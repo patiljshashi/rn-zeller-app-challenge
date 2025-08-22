@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CustomTextInput matches snapshot 1`] = `
+<View
+  style={
+    {
+      "marginBottom": 16,
+    }
+  }
+>
+  <TextInput
+    placeholder="Snapshot"
+    placeholderTextColor="#404040"
+    style={
+      [
+        {
+          "borderBottomWidth": 1,
+          "borderColor": "#E6E6E6",
+          "fontSize": 16,
+          "paddingVertical": 10,
+        },
+        undefined,
+        undefined,
+      ]
+    }
+    value="snap"
+  />
+</View>
+`;

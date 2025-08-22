@@ -1,0 +1,18 @@
+current directory: /Users/shashikant.patil/Documents/ZellerApp/vendor/bundle/ruby/3.4.0+1/gems/nkf-0.2.0/ext/nkf
+/Users/shashikant.patil/.rbenv/versions/3.4.0/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/shashikant.patil/Documents/ZellerApp/vendor/bundle/ruby/3.4.0+1/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250816-40803-9zof7j sitelibdir\=./.gem.20250816-40803-9zof7j clean
+
+current directory: /Users/shashikant.patil/Documents/ZellerApp/vendor/bundle/ruby/3.4.0+1/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250816-40803-9zof7j sitelibdir\=./.gem.20250816-40803-9zof7j
+compiling nkf.c
+linking shared-object nkf.bundle
+
+current directory: /Users/shashikant.patil/Documents/ZellerApp/vendor/bundle/ruby/3.4.0+1/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250816-40803-9zof7j sitelibdir\=./.gem.20250816-40803-9zof7j install
+/usr/bin/install -c -m 0755 nkf.bundle ./.gem.20250816-40803-9zof7j
+
+current directory: /Users/shashikant.patil/Documents/ZellerApp/vendor/bundle/ruby/3.4.0+1/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250816-40803-9zof7j sitelibdir\=./.gem.20250816-40803-9zof7j clean

@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CustomText matches snapshot 1`] = `
+<Text
+  style={
+    [
+      {
+        "fontFamily": "System",
+      },
+      {
+        "fontSize": 16,
+        "lineHeight": 22,
+      },
+      {
+        "color": "#FFFFFF",
+      },
+      {
+        "fontWeight": "400",
+      },
+      undefined,
+    ]
+  }
+>
+  Snapshot
+</Text>
+`;
